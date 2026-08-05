@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="200" viewBox="0 0 300 200" role="img" aria-label="Platinum sponsor placeholder logo">
+  <rect width="300" height="200" fill="#F8FAFC"/>
+  <rect x="25" y="25" width="250" height="150" rx="20" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="150" y="110" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" fill="#0B2F5C" font-weight="700">Platinum</text>
+  <text x="150" y="145" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#475569">TODO logo</text>
+</svg>
+
