@@ -10,13 +10,7 @@
 
 ## What visitors can do
 
-```mermaid
-flowchart LR
-    H([Home]) --> A[Learn<br/>themes, speakers, committee]
-    H --> P[Submit<br/>call for papers, dates, guidelines]
-    H --> R[Attend<br/>registration, venue, stay]
-    H --> C[Connect<br/>contact, newsletter, sponsors]
-```
+<p align="center"><img src="docs/diagrams/what-visitors-can-do.png" alt="What visitors can do: Home, Learn themes, speakers, committee, Submit call for papers, dates, guidelines, Attend registration, venue, stay, Connect contact, newsletter, sponsors" width="391"></p>
 
 ## How it is built
 
