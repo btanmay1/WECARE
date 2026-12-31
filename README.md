@@ -1,52 +1,37 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# WECARE 2027
 
-## Getting Started
+**A website for an international conference on water, environment and ecology at Thapar Institute, Patiala.**
 
-First, run the development server:
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square) ![React](https://img.shields.io/badge/React-20232A?style=flat-square) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square) ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+📅 25–26 March 2027 · 📍 TIET, Patiala
+
+<p align="center"><img src="public/images/hero/tiet_admin.jpg" alt="Thapar Institute campus" width="720"></p>
+
+## What visitors can do
+
+```mermaid
+flowchart LR
+    H([Home]) --> A[Learn<br/>themes, speakers, committee]
+    H --> P[Submit<br/>call for papers, dates, guidelines]
+    H --> R[Attend<br/>registration, venue, stay]
+    H --> C[Connect<br/>contact, newsletter, sponsors]
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## How it is built
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+| | |
+|---|---|
+| ⏳ **Live countdown** | One config file sets the dates for the whole site |
+| 📱 **Any screen** | Responsive layout with a mobile menu |
+| ✅ **Checked forms** | Contact and newsletter input is validated on the server |
+| 🔎 **Search friendly** | Sitemap, robots file and social preview image |
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Run it
 
-## Learn More
+```bash
+npm install
+npm run dev      # http://localhost:3000
+```
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel (via GitHub)
-
-This repo is git-ready. To deploy:
-
-1. **Create a new GitHub repository** (on github.com, don't initialize it with a README/gitignore).
-2. **Push this project to it:**
-   ```bash
-   git remote add origin https://github.com/<your-username>/<your-repo>.git
-   git branch -M main
-   git push -u origin main
-   ```
-3. **Import the repo on Vercel:**
-   - Go to [vercel.com/new](https://vercel.com/new)
-   - Select "Import Git Repository" and choose the repo you just pushed
-   - Vercel auto-detects Next.js — leave the default build settings (`npm run build`)
-   - Click **Deploy**
-
-That's it — every future `git push` to `main` will automatically redeploy the site. This keeps the API routes (`/api/contact`, `/api/newsletter`, `/api/registration-status`, `/api/announcements`) fully working, unlike static hosts such as GitHub Pages.
-
-### Environment variables
-If any API routes need secrets (e.g. an email service key for the contact form), add them under Vercel → Project Settings → Environment Variables before deploying, and mirror them in a local `.env.local` (already gitignored) for development.
+Edit names, dates and links in [`src/config/site.ts`](src/config/site.ts), and announcements in [`content/announcements`](content/announcements).
